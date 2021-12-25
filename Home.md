@@ -3,6 +3,7 @@ Welcome to the HannahsBlog wiki!
 How I configured this blog:
 * On PC - Opened and started R.
 * created a new site with Blogdown::new_site(theme = "philescandon/xminTemplate")   
+You can also just use the File-New Project - Website with Blogdown option and choose the template theme in the theme edit box.
 Build is the directory of your choice - I used **/users/work/RNotebooks**
 The template name might not be accurate but the steps are the same.
 * I then created a new project in R using that directory.
